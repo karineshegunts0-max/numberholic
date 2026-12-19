@@ -1,0 +1,28 @@
+{
+  "redirects": [
+    {
+      "source": "/get",
+      "has": [{ "type": "header", "key": "user-agent", "value": "(?i).*(iphone|ipad|ipod).*" }],
+      "destination": "https://apps.apple.com/app/id6781421741",
+      "permanent": false
+    },
+    {
+      "source": "/get/",
+      "has": [{ "type": "header", "key": "user-agent", "value": "(?i).*(iphone|ipad|ipod).*" }],
+      "destination": "https://apps.apple.com/app/id6781421741",
+      "permanent": false
+    },
+    {
+      "source": "/get",
+      "has": [{ "type": "header", "key": "user-agent", "value": "(?i).*android.*" }],
+      "destination": "https://play.google.com/store/apps/details?id=com.karine.numberholic",
+      "permanent": false
+    },
+    {
+      "source": "/get/",
+      "has": [{ "type": "header", "key": "user-agent", "value": "(?i).*android.*" }],
+      "destination": "https://play.google.com/store/apps/details?id=com.karine.numberholic",
+      "permanent": false
+    }
+  ]
+}

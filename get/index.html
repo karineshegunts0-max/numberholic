@@ -7,18 +7,9 @@
   <meta name="description" content="Download Numberholic — math brain game for iPhone and Android." />
   <meta property="og:title" content="Numberholic — Math Brain Game" />
   <meta property="og:description" content="Solve falling equations, build combos, and train your brain. Free on iPhone and Android." />
-  <script>
-    (function () {
-      var IOS = "https://apps.apple.com/app/id6781421741";
-      var ANDROID = "https://play.google.com/store/apps/details?id=com.karine.numberholic";
-      var ua = navigator.userAgent || "";
-      var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
-                  (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-      if (isIOS) { location.replace(IOS); }
-      else if (/Android/i.test(ua)) { location.replace(ANDROID); }
-    })();
-  </script>
+  <meta name="color-scheme" content="dark" />
   <style>
+    html { background: #0a0916; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -46,6 +37,17 @@
     }
     a.btn:hover { opacity: 0.9; }
   </style>
+  <script>
+    (function () {
+      var IOS = "https://apps.apple.com/app/id6781421741";
+      var ANDROID = "https://play.google.com/store/apps/details?id=com.karine.numberholic";
+      var ua = navigator.userAgent || "";
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+                  (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      if (isIOS) { location.replace(IOS); }
+      else if (/Android/i.test(ua)) { location.replace(ANDROID); }
+    })();
+  </script>
 </head>
 <body>
   <main>
